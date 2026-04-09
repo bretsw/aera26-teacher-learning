@@ -1,0 +1,216 @@
+---
+title: "Advancing Teacher Learning"
+subtitle: "Big Ideas and Small Musings"
+author: "Bret Staudt Willet | Florida State University"
+date: "April 10, 2026"
+output:
+  xaringan::moon_reader:
+    lib_dir: libs
+    seal: true
+    css: [default, 'custom.css', 'custom-fonts.css']
+    nature:
+      titleSlideClass: [left, bottom]
+      highlightStyle: github
+      highlightLines: true
+      countIncrementalSlides: false
+---
+
+```{r setup, include=FALSE}
+usethis::use_git_ignore(c("*.csv", "*.rds"))
+options(htmltools.dir.version = FALSE)
+
+library(knitr)
+library(tidyverse)
+library(xaringan)
+library(fontawesome)
+```
+
+class: inverse, center, middle
+
+# `r fa("fas fa-images", fill = "#fff")`
+
+**View the slides:** 
+
+[bretsw.com/aera26-teaching-learning](https://bretsw.com/aera26-teaching-learning/)
+
+
+
+---
+
+class: inverse, center, middle
+
+# `r fa("far fa-compass", fill = "#fff")` <br><br> Session Overview
+
+---
+
+# `r fa("far fa-compass", fill = "#fff")` AERA Listing
+
+```{r, out.width = "640px", echo = FALSE, fig.align = "center"}
+include_graphics("img/teacher.jpg")
+```
+
+*Digital Professionalism and Immersive Technologies in Teacher Education and Practice*
+
+--
+
+**Advancing Teacher Learning: Big Ideas and Small Musings**
+
+
+
+
+
+---
+
+class: inverse, center, middle
+
+# `r fa("fas fa-lightbulb", fill = "#fff")` <br><br> Big Ideas
+
+---
+
+# `r fa("fas fa-lightbulb", fill = "#fff")` Big Ideas: Study 1
+
+### *Why Pre-Service Teachers Don’t Use Social Media: Prerequisites and Reasons of Non-Users*
+
+**Hermann Dzingel:** hermann.dzingel@uni-potsdam.de
+
+<hr>
+
+--
+
+- **Big Idea:** Non-use is a research gap
+
+--
+
+- **Implications:** Non-use is a conscious, context-dependent decision; non-use is a legitimate professional stance
+
+--
+
+- **I’m left thinking about:** What are all the places where teachers are learning?
+
+
+
+---
+
+# `r fa("fas fa-lightbulb", fill = "#fff")` Big Ideas: Study 2
+
+### *The Impact of Social Media on K-12 Teachers’ Perceptions of Their Profession: An Experimental Study*
+
+**Victoria Puglia:** victoria.puglia@mass.gov <br> **Suzanne Graham:** suzanne.graham@unh.edu
+
+<hr>
+
+--
+
+- **Big Idea:** A social message's impact depends on its strength, immediacy, and the number of exposures
+
+--
+
+- **Implications:** Exposure to negative social media content diminished participants' perceptions of their professional environment
+
+--
+
+- **I’m left thinking about:** How can we observe Social Impact in practice?
+
+
+
+---
+
+# `r fa("fas fa-lightbulb", fill = "#fff")` Big Ideas: Study 3
+
+### *Integrate Virtual Reality in Science Education: An Ethnographic Case Study of Faculty and Students/Pre-service Teachers Experiences*
+
+**Wei Wu:** weiwu@mail.fresnostate.edu
+
+<hr>
+
+--
+
+- **Big Idea:** Pre-service teachers rarely receive pedagogically guided experiences that help them recognize VR's instructional promise and limitations
+
+--
+
+- **Implications:** Exposing future educators to emerging technologies like VR at an early stage can cultivate *change agents* who will transform future science education
+
+--
+
+- **I’m left thinking about:** Why does widespread VR adoption remain sporadic?
+
+
+
+
+
+---
+
+class: inverse, center, middle
+
+# `r fa("fas fa-otter", fill = "#fff")` Small Musings
+
+---
+
+# `r fa("fas fa-otter", fill = "#fff")` Small Musing 1
+
+```{r, out.width = "600px", echo = FALSE, fig.align = "center"}
+include_graphics("img/teacher.jpg")
+```
+
+### Contextual Effects
+
+--
+
+**Sociotechnical Systems:** Non-use of social media, positive/negative Instagram, VR
+
+
+
+---
+
+# `r fa("fas fa-otter", fill = "#fff")` Small Musing 2
+
+```{r, out.width = "600px", echo = FALSE, fig.align = "center"}
+include_graphics("img/teacher.jpg")
+```
+
+### Individual Experiences
+
+--
+
+**Invisible Labor:** Background, Identity, Care, Precarious, Remote
+
+---
+
+# `r fa("fas fa-otter", fill = "#fff")` Small Musing 3
+
+```{r, out.width = "600px", echo = FALSE, fig.align = "center"}
+include_graphics("img/teacher.jpg")
+```
+
+### Naturalistic Inquiry
+
+--
+
+**Teachers' Learning Ecosystems:** Where and how are teachers actually learning? 
+
+
+
+
+
+---
+
+class: inverse, center, middle
+
+# `r fa("fas fa-question", fill = "#fff")` <br><br> Follow Up
+
+**Let's Connect More**
+
+<hr>
+
+**Hermann Dzingel:** hermann.dzingel@uni-potsdam.de
+
+**Victoria Puglia:** victoria.puglia@mass.gov <br> **Suzanne Graham:** suzanne.graham@unh.edu
+
+**Wei Wu:** weiwu@mail.fresnostate.edu
+
+<hr>
+
+**Bret Staudt Willet** <br><br> Florida State University
+
+`r fa("envelope", fill = "#fff")` [bret.staudtwillet@fsu.edu](mailto:bret.staudtwillet@fsu.edu) | `r fa("globe", fill = "#fff")` [bretsw.com](https://bretsw.com/) | `r fa("fab fa-github", fill = "#fff")` [GitHub](https://github.com/bretsw/)
