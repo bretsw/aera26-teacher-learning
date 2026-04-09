@@ -1,6 +1,6 @@
 # Advancing Teacher Learning: Big Ideas and Small Musings
 
-Presentation slide deck for **AECT 2025**
+Presentation slide deck for **AECT 2026**
 
 April 10, 2026
 
